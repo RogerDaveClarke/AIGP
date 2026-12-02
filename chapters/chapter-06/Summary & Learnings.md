@@ -7,7 +7,7 @@
 ## Summary
 
 ### Product Liability
-Product Liability laws are premised on physical tangile goods where the definition of a product is usually self-evident. Assessing what constitutes a defect is relatively simple and, responsibility, at least from a design, manufacturing and supply chain perspective can be reasonably established. 
+Product Liability laws are premised on tangile personal goods where the definition of a product is usually self-evident. Assessing what constitutes a defect is relatively simple and, responsibility, at least from a design, manufacturing and supply chain perspective can be reasonably established. It's worth noting that, the definition of software as a product varies greatly across both different states and international jurisdictions.
 
 In this traditional paradigm product labiality law recognizes three types of defects at the point sale.
  - Manufacturing (Deviates from its specification)
@@ -18,7 +18,10 @@ These doctrines, whilst still very much applicable to physical goods, become ver
  -  A defect could arise from flawed training, fine tuning, deployment controls, the lack of monitoring or risk detection and management policies.
  -  Harm could emanate from based model training, design choices, downstream integration, fine-tuning, deployment, operational misuse or lack of oversight.
  -  Responsibility is difficult to establish given the diffuse inputs and stages that breathe life into a useable AI solution.
- 
+
+The EU Product Liability Directive (2024/2853) establishes covers physical/software products an AI systems using a broader concept of a defect:
+ -  A product is defective if it fails to provide a reasonable level of safety that a person is entitled to expect taking into account characteristics such as a product's learning capacity, interconnectivity, autonomy or cybersecurity and, safety is assessed from availabilty in the marketplace and throughout its entire lifecycle.
+
 ## Key Terminology
 
 ## Principal Learnings & Reflections
