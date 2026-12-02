@@ -14,10 +14,11 @@ In this traditional paradigm product labiality law recognizes three types of def
  - Design (Meets the specification but is still unreasonabily dangerous)
  - Failure to warn (a foreseeable risk could have been avoided or mitigated through instrutions or notifications)
 
-These doctrines, whilst still very much applicable to physical goods, become very challenging when applied to AI due to the difficulty in determining the precise source or some combination of. For example:
-1. A defect could arise from flawed training, fine tuning, deployment controls, the lack of monitoring or risk detection and management policies.
-2. Harm could emanate from 
-
+These doctrines, whilst still very much applicable to physical goods, become very challenging when applied to AI due to the difficulty isolating the precise source. For example:
+ -  A defect could arise from flawed training, fine tuning, deployment controls, the lack of monitoring or risk detection and management policies.
+ -  Harm could emanate from based model training, design choices, downstream integration, fine-tuning, deployment, operational misuse or lack of oversight.
+ -  Responsibility is difficult to establish given the diffuse inputs and stages that breathe life into a useable AI solution.
+ 
 ## Key Terminology
 
 ## Principal Learnings & Reflections
