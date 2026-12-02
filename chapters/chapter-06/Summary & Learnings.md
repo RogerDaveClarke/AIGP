@@ -24,8 +24,8 @@ The EU Product Liability Directive [PLD] (2024/2853) establishes covers physical
  - Liability includes operators such as developers, deployers, integrators, importers and online platforms.
 
 Liability is analyzed using two legal theories: strict and negligence with the key distinction being fault. 
-- Strict: a claimant must prove they suffered damage or injury due to a product being defective and establish a causal link between both. In an AI context, it's not always clear why the system failed, where the fault lies, which actors made specific decisions and what evidence constitutes the source of the defect. The PLD addressed this 
--   
+- Strict: a claimant must prove they suffered damage or injury due to a product being defective and establish a causal link between both. In an AI context, it's not always clear why the system failed, where the fault lies, which actors made specific decisions and what evidence constitutes the source of the defect. The PLD addressed this eases the burden of proof using rebuttable presumptions where the existence of a defect maybe inferred where the product does comply with mandatory safety requirements, the claimant shows a causal link between defect and damage, but, full proof is technically difficult to establish, a product malfunction under normal conditions suggests the existance of a defect.
+- Negligence: A claimant must prove they exercised reasonable care.    
 
 ## Key Terminology
 
