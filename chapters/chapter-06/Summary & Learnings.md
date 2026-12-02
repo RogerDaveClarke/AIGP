@@ -19,8 +19,13 @@ These doctrines, whilst still very much applicable to physical goods, become ver
  -  Harm could emanate from based model training, design choices, downstream integration, fine-tuning, deployment, operational misuse or lack of oversight.
  -  Responsibility is difficult to establish given the diffuse inputs and stages that breathe life into a useable AI solution.
 
-The EU Product Liability Directive (2024/2853) establishes covers physical/software products an AI systems using a broader concept of a defect:
+The EU Product Liability Directive [PLD] (2024/2853) establishes covers physical/software products an AI systems using a broader concept of a defect:
  -  A product is defective if it fails to provide a reasonable level of safety that a person is entitled to expect taking into account characteristics such as a product's learning capacity, interconnectivity, autonomy or cybersecurity and, safety is assessed from availabilty in the marketplace and throughout its entire lifecycle.
+ - Liability includes operators such as developers, deployers, integrators, importers and online platforms.
+
+Liability is analyzed using two legal theories: strict and negligence with the key distinction being fault. 
+- Strict: a claimant must prove they suffered damage or injury due to a product being defective and establish a causal link between both. In an AI context, it's not always clear why the system failed, where the fault lies, which actors made specific decisions and what evidence constitutes the source of the defect. The PLD addressed this 
+-   
 
 ## Key Terminology
 
