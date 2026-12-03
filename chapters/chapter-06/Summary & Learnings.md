@@ -1,8 +1,8 @@
 ﻿# Chapter 6: How Existing Laws Intersect with AI
 
-- **Reading date:**
+- **Reading date:** 12/2/2026
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** Not started
+- **Status:** Completed
 
 ## Summary
 There is a wide range of existing laws that be applied to AI such as Copyright, Patent, Privacy, Anti-Discrimination, Consumer Production, Competition and Product Liability. These were formulated long before the wide-spread use of AI with the result that their application to this new domain can be very technically complex. AI, unlike physical or deterministic products, is statistical and non-deterministic in nature, is comprised of numerous data sources, layers and actions, any one of which or, some combination of, could be the root cause of harm. In some cases, the existing laws can be directly applied to AI scenarios whilst in others, the complexity and opacity of AI makes apply existing doctrines exceptionally challenging. Even the existing definitions of a what constitutes a product or liability require reconsideration. There are two examples of legal frameworks that can be applied to AI and these are the GDPR and the EU Product Liability Directive.
