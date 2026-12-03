@@ -32,7 +32,29 @@ The EU Product Liability Directive [PLD] (2024/2853) establishes covers physical
 
 **Notions of Harm, Damages and Remedies**
 
-### 
+### Competition
+Competition law focuses on agreements that limit competition, abuse of market power by dominate players and avoiding excessive concentration through mergers and acquisitions. Specific to AI, the focus is on preventing tech incumbents from monopolizing foundational AI inputs and stopping algorithms from autonomously colluding on prices.
+
+**Structural & Market Power**
+Prevent a small number of dominant tech firms from locking up the generative AI ecosystem.
+ - Control of key inputs and preventing bottlenecks in specialized compute (GPUs), cloud infrastructure, proprietary training data, and top engineering talent.
+ - Strategic partnerships and "acqui-hires." Multi-billion-dollar investments and cloud-compute deals between tech giants and AI startups can function as de facto mergers that evade traditional antitrust review
+ - Tying and self-preferencing. Dominant digital platforms face scrutiny over bundling their own AI assistants into existing software suites or favoring their own AI models in search and cloud marketplaces
+ - Data scraping and market foreclosure. Content publishers are raising antitrust questions alongside copyright claims, arguing that AI scrapers extract value and drain web traffic without compensation, threatening the survival of independent content markets
+
+**Algorithmic Collusion & Pricing Risks**
+Using AI tools to set prices or make business decisions creates major compliance risks under traditional anti-cartel laws
+ - Shared pricing algorithms (Hub-and-Spoke). When competing businesses use the same third-party AI pricing software—which relies on pooled, non-public competitor data to recommend prices—regulators treat this as illegal price-fixing (seen in major enforcement actions like the RealPage litigation).
+ - Autonomous collusion ("Ghost Cartels"). Self-learning pricing algorithms can independently discover that matching a competitor's high prices maximizes profits, leading to tacit price coordination without human executives ever communicating.
+ - Personalized pricing and steering. Firms with strong market positions risk violating abuse-of-dominance rules if they use AI to engage in exploitative dynamic pricing or subtly steer consumers away from rival offerings
+ - Delegating pricing decisions to an AI system does not eliminate competition risk.
+ - Such AI systems should not become a conduit for competitor coordination or improper information exchange. 
+
+**Global Regulatory Enforcement**
+ - United States. The Federal Trade Commission (FTC) and Department of Justice (DOJ) have issued joint statements warning against AI monopolies, published reports on cloud-AI partnerships, and aggressively prosecuted algorithmic price-fixing in housing and hospitality.
+ - European Union & UK. The European Commission and the UK's Competition and Markets Authority (CMA) apply both traditional antitrust rules (Articles 101 and 102 TFEU) and newer digital gatekeeper laws (like the EU Digital Markets Act) to audit AI foundation model partnerships and prevent market tipping.
+
+
 ## Key Terminology
 
 ## Principal Learnings & Reflections
