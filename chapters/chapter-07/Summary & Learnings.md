@@ -5,12 +5,20 @@
 - **Status:** Started
 
 ## Summary
-Many jurisdictions have passed AI specific legislation, some of which is guidance and in cards hard law in the form of frameworks.
+Many jurisdictions have passed AI specific legislation, such as the EU, South Korea and United States, some of which is guidance other hard law in the form of frameworks.
 
 ### EU AI Act
 A comprehensive legal framework that provides a clear pathway to responsible AI, by setting clear expectations of how AI systems should be developed and deployed and governs any organization whose AI systems are placed within the E.U. or used within in. The purpose is to strengthen protections for health, safety and fundamental rights, create a more predictable regulatory environment and support innovation. The framework uses a risk-based approach that assigns obligations according to the impact of an AI system. 
 
+
+### South Korea
+
+### United States
+
+
 ## Key Terminology
+- **A Machine based system** is designed to operate with varying levels of autonomy that it may exhibit adaptiveness after deployment and, that for explicit or implicit objectives, infers from the input it receives, how to generate outputs predictions, content, decisions and recommendations that can influence physical or virtual enviroments.
+- **Autonomny** AI system designed to operate with independence of actions from human involvement or intervention and the capacity to make at least some determinations on its own. 
 
 ## Principal Learnings & Reflections
 
