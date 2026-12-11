@@ -22,8 +22,9 @@ A comprehensive legal framework that provides a clear pathway to responsible AI,
  - **EU AI Act Recitals** 180 whose purpose is to interpretative guidance on legislative intent
  - **EU AI Act Inferencing** The ability to infer distinguishes from other systems
  - **EU AI Act Adaptiveness** The ability to change behavior while in use including self-learning, discover new patterns or identify relationships beyond the initial training
- - **EU AI Act Objectives** These are the internal goals that guide how an AI system performs its tasks. Explicit are goals encoded by the developer, implicit are  
-
+ - **EU AI Act Objectives** These are the internal goals that guide how an AI system performs its tasks. Explicit are goals encoded by the developer, implicit are
+ - **EU AI Act Recitals GPAI** An AI model, including where such an AI model is trained with a large amount of data using self-supervision at scale, that displays significant generality and is capable of performing a wide range of distinct tasks and can be integrated into downstream systems or applications with the exception of research, development or prototyping systems.
+ - **GPAI Systemic Risk** has two qualifying conditions 1) high capabilities where they match or exceed those recorded in the most advance models and 2) designated by the Commission has having capabilities based on criteria set forth in Annex XIII.  
 ## Principal Learnings & Reflections
 
 ## Practical Implications
