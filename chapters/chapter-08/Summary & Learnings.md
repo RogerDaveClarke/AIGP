@@ -12,7 +12,7 @@ The framework which is **outcome-focused and non-prescriptive**, **law, industry
 
 ## Key Terminology
 - **Industry Standard**:
-- **Socio-technical risk**: 
+- **Socio-technical risk**: The potential for harm, failure, or unintended consequences that emerges from the complex interactions between technology, human behavior, organizational processes, and the broader environment. Rather than treating technical bugs and human errors as isolated problems, a socio-technical perspective recognizes that system failures usually happen at the seams where people, tools, and policies meet.
 
 ## Principal Learnings & Reflections
 
