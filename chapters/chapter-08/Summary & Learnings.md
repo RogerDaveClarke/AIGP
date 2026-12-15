@@ -21,6 +21,8 @@ This function uses qualitative and quantitative tools and techniques to analyze 
 #### Measure ####
 This functional allocates resources to determine how mapped and measured risks are handled utilizing **risks prioritized based on likelihood, impact and org. tolerance**, **mitigation methods documented**, **resources allocated to highest risks** and **risk decisions documented**.
 
+*** RMF Playbook ###
+Offers suggested actions to operationalize risk management including aligning core functions with the framework, deeper overviews of each subcategory, suggests questions organizations can consider in documenting and disclosing risks management activities and references additional resources for each subcategory to define paths for adoption, experimentation and maturation. 
 
 ## Key Terminology
 - **Industry Standard**:
