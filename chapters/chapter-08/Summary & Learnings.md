@@ -13,8 +13,9 @@ The framework which is **outcome-focused and non-prescriptive**, **law, industry
 AI risk management needs to be embedded in an organization across people, policies, procedures and practices through establishing organizational **accountability**, **integrating risk management into existing organizational processes**, **alignment with legal and regulatory requirements**, **full lifecycle (design, deployment and use)**, **Clear definition of cross-functional R&R**, **strong culture of training and team empowerment**, **Inclusion of 3-parties in risk management**.
 
 #### Map ####
+This function is used to create a shared understanding and baseline of the system, how it will be used, whom it may affect and under what conditions it may cause harm. This is achieved using an analytical framework used to identify systems risks utilizing information categories such as **system intended purpose, benefits, requirements and costs**, **organization mission, business values and risk tolerance**, **assumptions and limitations**, **Laws and regulations**, **Human oversight processes** and **Internal risk controls**.
 
-#### Manage ####
+#### Measure ####
 
 #### Measure ####
 
