@@ -16,8 +16,10 @@ This function embeds risk management in an organization across people, policies,
 This function is used to create a shared understanding and baseline of the system, how it will be used, whom it may affect and under what conditions it may cause harm. This is achieved using an analytical framework used to identify systems risks utilizing information categories such as **system intended purpose, benefits, requirements and costs**, **organization mission, business values and risk tolerance**, **assumptions and limitations**, **Laws and regulations**, **Human oversight processes** and **Internal risk controls**.
 
 #### Measure ####
+This function uses qualitative and quantitative tools and techniques to analyze risks creating evidence supported by methodologically measurement supported by sound scientific, legal and ethical norms with ongoing review and validation, activities performed before and after deployment, full set of trustworthy AI test characteristics and results documented, documented risks not measured and why, processes to track risk over time including user feedback.
 
 #### Measure ####
+This functional allocates resources to determine how mapped and measured risks are handled utilizing **risks prioritized based on likelihood, impact and org. tolerance**, **mitigation methods documented**, **resources allocated to highest risks** and **risk decisions documented**.
 
 
 ## Key Terminology
