@@ -23,7 +23,7 @@ This functional allocates resources to determine how mapped and measured risks a
 
 ### Companion Resources ###
  - **RMF Playbook:** Offers suggested actions to operationalize risk management including aligning core functions with the framework, deeper overviews of each subcategory, suggests questions organizations can consider in documenting and disclosing risks management activities and references additional resources for each subcategory to define paths for adoption, experimentation and maturation. 
- - **GenI Profile:**
+ - **GenI Profile:** Focused on specific risks such as access to information, capabilities or creation of chemical, biological, radiological or nuclear, Confabulation, dangerous, violent or hateful conduct, unauthorized use, disclosure or deanonymization of private data, environmental impacts, harmful bias and homogenization, human-ai configuration and information integrity.
 
 ## Key Terminology
 - **Industry Standard**:
