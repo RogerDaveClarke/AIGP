@@ -31,6 +31,8 @@ This functional allocates resources to determine how mapped and measured risks a
 ### United States ###
 The U.S. has a proposed AI National Policy Framework for AI which includes Adoption commercially reasonable privacy and age protections, local communities don't experience higher electricity costs due to data centers, a copyright protection compensation negotiation model, providing federal training datasets, deferring legislative power to existing agencies and federal regulation that overrides state to prevent fragmentation.   
 
+### ISO Standards ###
+
 
 ## Key Terminology
 - **Industry Standard**:
