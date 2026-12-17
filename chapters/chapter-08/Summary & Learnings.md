@@ -32,7 +32,8 @@ This functional allocates resources to determine how mapped and measured risks a
 The U.S. has a proposed AI National Policy Framework for AI which includes Adoption commercially reasonable privacy and age protections, local communities don't experience higher electricity costs due to data centers, a copyright protection compensation negotiation model, providing federal training datasets, deferring legislative power to existing agencies and federal regulation that overrides state to prevent fragmentation.   
 
 ### ISO Standards ###
-
+#### OECD ####
+The OCED, building on its AI Principles, provides a framework of policies and tools that maps the principles and their details to real-world examples in its AI Incidents and Hazards Monitor. This provides **Technical Tools** used to address bias, transparency explainability, performance, robustness and security, **Procedural Tools** development, deployment and maintenance guides, **Education Tools** and **Methodologies** to measure and evaluate AI trustworthiness and risks. 
 
 ## Key Terminology
 - **Industry Standard**:
