@@ -26,7 +26,11 @@ This functional allocates resources to determine how mapped and measured risks a
  - **GenI Profile:** Focused on specific risks such as access to information, capabilities or creation of chemical, biological, radiological or nuclear, Confabulation, dangerous, violent or hateful conduct, unauthorized use, disclosure or deanonymization of private data, environmental impacts, harmful bias and homogenization, human-ai configuration, information integrity and security, intellectual property, obscene, degrading, or abusive content and value chain.
 
 ### NSIT ARIA (Assessing risks and impacts of AI###
-A governmental and academia program to develop and test new technical methods and benchmarks to evaluate AI systems under realistic conditions. 
+ - A governmental and academia program to develop and test new technical methods and benchmarks to evaluate AI systems under realistic conditions.
+
+### United States ###
+The U.S. has a proposed AI National Policy Framework for AI which includes Adoption commercially reasonable privacy and age protections, local communities don't experience higher electricity costs due to data centers, a copyright protection compensation negotiation model, providing federal training datasets, deferring legislative power to existing agencies and federal regulation that overrides state to prevent fragmentation.   
+
 
 ## Key Terminology
 - **Industry Standard**:
