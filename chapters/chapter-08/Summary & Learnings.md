@@ -36,7 +36,8 @@ The U.S. has a proposed AI National Policy Framework for AI which includes Adopt
 The OCED, building on its AI Principles, provides a framework of policies and tools that maps the principles and their details to real-world examples in its AI Incidents and Hazards Monitor. This provides **Technical Tools** used to address bias, transparency explainability, performance, robustness and security, **Procedural Tools** development, deployment and maintenance guides, **Education Tools** and **Methodologies** to measure and evaluate AI trustworthiness and risks. 
 
 #### ISO ####
-**ISO/IEC 42001** is an AI Management Systems (AIMS) used to create a systemic method for handling a range of AI risks that integrates with ISO 27001 & 27701)  
+- **ISO/IEC 42001** is an AI Management Systems (AIMS) used to create a systemic method for handling a range of AI risks that integrates with ISO 27001 & 27701), applies to any organization developing or deploying an AI system, covers the full AI life cycle and provides a framework that demonstrates commitment to regulations, customers and stakeholders. An organization using this must
+   - rr
 
 
 ## Key Terminology
