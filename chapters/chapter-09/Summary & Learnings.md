@@ -1,8 +1,8 @@
 ﻿# Chapter 9: Best Practices for Designing AI
 
-- **Reading date:**
+- **Reading date:** 12/17
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** Not started
+- **Status:** In Progress
 
 ## Summary
 
