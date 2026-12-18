@@ -15,13 +15,16 @@ The focus is on examining the potential consequences (intend uses versus benefit
 The  Impact Assessment begins with the system description, purpose and use cases which forms a baseline examining categories such as the stakeholders who may or may not be impacted, potential benefits and harms (positive and negative to each stakeholder group including Fairness, privacy and security, health safety and psychological well-being and societal/environmental effects), technical integrity, transparency and human oversight. Organizations should create a single governance entry point for all AI system proposals ensuring consistent intake, evaluation criteria to identify risks, decision making and documentation process. This is critical to ensure normalized accountability, strengthen institutional learning and support proportional governance creating a reliable mechanism for differentiating treatment based on risk and context. The timing of assessments can be challenging, two early on the system proposal does not provide sufficient information, too late and the proposal may have already entered implementation. The in the latter, case an assessment may result in findings that cause rework and additional costs. Assessments should be considered living documents which are subject to re-review when a system accounts for new use cases, deploys to different geographies, add new functionalities or capabilities, uses new data sets and encounters unanticipated outcomes or misuse. 
 
 The Legal Review 
+
 ### Control Framework
+This framework creates the mechanisms to mitigate identified risks to achieve the goals of prevention, detection and response (mitigate). Controls have both a functional role (what the control is meant to accomplish) and the implementation layer which is where the control operates (within the system or organization).  Prevention are controls built into the system to reduce harm including input validation, response constraints, architectural separation of components and RBAC. Detection identifies risk as they emerge enabling investigation and containment and needs to include traceability, monitoring and automated early warning indicators. Response limits harm once a risk has occurred and needs to include human escalation pathways and model/configuration rollbacks.   
 
 ### Development Readiness
 
 
 ## Key Terminology
-
+ - **Refusal**: A response in which the model declines to generate content because it fails safety, legal or policy constraints.
+   
 ## Principal Learnings & Reflections
 
 ## Practical Implications
