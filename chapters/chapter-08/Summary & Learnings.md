@@ -43,11 +43,11 @@ The OCED, building on its AI Principles, provides a framework of policies and to
    - Translate planning into action implementing controls, monitoring effectiveness and adjusting where necessary.
    - Monitoring including controls, audits and driving improvements
  
-- **ISO/IEC 24027** is a technical standard that provides guidance on addressing three types of unwanted bias throughout the lifecycle using three categories: 
+- **ISO/IEC 24027** is a technical standard that provides guidance on addressing three types of unwanted bias throughout the lifecycle phases: 
    - Human cognitive biases, Data bias, Engineering decisions
-   - **Bias Type: Inception** The decision to proceed with the design and deployment identifying relevant laws, standards, impacted stakeholders and groups, select and document data sources and include diverse perspectives.   
-   - **Bias Type: Design and Development** Creating an AI system, data representation and labelling, balanced and representative data sets removing and offsetting bias, personnel background diversity experience and consider how design choices impact bias.   
-   - **Bias Type: Verification and Validation** 
+   - **Inception** The decision to proceed with the design and deployment identifying relevant laws, standards, impacted stakeholders and groups, select and document data sources and include diverse perspectives.   
+   - **Design and Development** When creating an AI system, data representation and labelling, balanced and representative data sets removing and offsetting bias, personnel background diversity experience and consider how design choices impact bias.   
+   - **Verification and Validation** Identify and mitigate using static analysis of training data with processes to detect imbalances, identify inconsistencies or errors in data labelling, validity testing for unexpected patterns, user testing, continuous monitoring post deployment.
 
 
 ## Key Terminology
