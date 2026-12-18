@@ -35,6 +35,10 @@ The U.S. has a proposed AI National Policy Framework for AI which includes Adopt
 #### OECD ####
 The OCED, building on its AI Principles, provides a framework of policies and tools that maps the principles and their details to real-world examples in its AI Incidents and Hazards Monitor. This provides **Technical Tools** used to address bias, transparency explainability, performance, robustness and security, **Procedural Tools** development, deployment and maintenance guides, **Education Tools** and **Methodologies** to measure and evaluate AI trustworthiness and risks. 
 
+#### ISO ####
+**ISO/IEC 42001** is an AI Management Systems (AIMS) used to create a systemic method for handling a range of AI risks that integrates with ISO 27001 & 27701)  
+
+
 ## Key Terminology
 - **Industry Standard**:
 - **Socio-technical risk**: The potential for harm, failure, or unintended consequences that emerges from the complex interactions between technology, human behavior, organizational processes, and the broader environment. Rather than treating technical bugs and human errors as isolated problems, a socio-technical perspective recognizes that system failures usually happen at the seams where people, tools, and policies meet.
