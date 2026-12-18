@@ -12,6 +12,7 @@
  - [ISO/IEC 27001](https://www.iso.org/standard/27001)
  - [ISO/IEC 27701](https://www.iso.org/standard/27701)
  - [ISO/IEC 24021](https://www.iso.org/standard/24027)
+ - [International AI Report](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)
 
 ## Notes
 
