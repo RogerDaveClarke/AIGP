@@ -37,7 +37,14 @@ The OCED, building on its AI Principles, provides a framework of policies and to
 
 #### ISO ####
 - **ISO/IEC 42001** is an AI Management Systems (AIMS) used to create a systemic method for handling a range of AI risks that integrates with ISO 27001 & 27701), applies to any organization developing or deploying an AI system, covers the full AI life cycle and provides a framework that demonstrates commitment to regulations, customers and stakeholders. An organization using this must
-   - rr
+   - Executive leadership owns setting the direction and embedding AI governance into an organization's management and decision-making structures. Responsibilities include creating the AI policy aligned with organizational strategic objectives integrating the requirements into business processes, assigning clear R&R and communicating the importance of AI.
+   - Implementation is a risk-based approach, identifying both opportunities and risks, defining assessment and management criteria.
+   - Provide sufficient resources and support including qualified personnel, clear R&R, communications processes, infrastructure and tooling, documentation, monitoring and maintenance.
+   - Translate planning into action implementing controls, monitoring effectiveness and adjusting where necessary.
+   - Monitoring including controls, audits and driving improvements
+ 
+- **ISO/IEC 24027** is a technical report to address unwanted bias throughout the lifecycle using three categories: 
+   - Human cognitive biases, Data bias, Engineering decisions 
 
 
 ## Key Terminology
