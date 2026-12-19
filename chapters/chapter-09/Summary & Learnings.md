@@ -17,13 +17,14 @@ The  Impact Assessment begins with the system description, purpose and use cases
 The Legal Review 
 
 ### Control Framework
-This framework creates the mechanisms to mitigate identified risks to achieve the goals of prevention, detection and response (mitigate). Controls have both a functional role (what the control is meant to accomplish) and the implementation layer which is where the control operates (within the system or organization).  Prevention are controls built into the system to reduce harm including input validation, response constraints, architectural separation of components and RBAC. Detection identifies risk as they emerge enabling investigation and containment and needs to include traceability, monitoring and automated early warning indicators. Response limits harm once a risk has occurred and needs to include human escalation pathways and model/configuration rollbacks. The Implementation Layer determines where a control resides with three options Technical Controls which are part of system or its infrastructure, Procedural which manifest in workflows and human processes, and finally Governance, which are at the organizational oversight level.
+This framework creates the mechanisms to mitigate identified risks to achieve the goals of prevention, detection and response (mitigate). Controls have both a functional role (what the control is meant to accomplish) and the implementation layer which is where the control operates (within the system or organization).  Prevention are controls built into the system to reduce harm including input validation, response constraints, architectural separation of components and RBAC. Detection identifies risk as they emerge enabling investigation and containment and needs to include traceability, monitoring and automated early warning indicators. Response limits harm once a risk has occurred and needs to include human escalation pathways and model/configuration rollbacks. The Implementation Layer determines where a control resides with three options Technical Controls which are part of system or its infrastructure, Procedural which manifest in workflows and human processes, and finally Governance, which is at the organizational oversight level with formal risk acceptance and documented approval. Organizations should use a holistic approach based on: Mapping each risk to one or more controls (prevent, detect and response), triage risks, balance adequacy with feasibility, document residual risk and assign clear ownership.
 
 ### Development Readiness
 
 
 ## Key Terminology
  - **Refusal**: A response in which the model declines to generate content because it fails safety, legal or policy constraints.
+ - **Document residual risk**: map each risk to its control, explain the rational, describe any residual exposure and state the next reassessment date.
    
 ## Principal Learnings & Reflections
 
