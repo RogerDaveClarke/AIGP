@@ -24,7 +24,8 @@ This phase is a pre-cursor to training and is comprised of Requirements Gatherin
 
 - Requirements create the link between the conceptual and practical implementation translating the system's defined purpose into operational context and specific requirements. These determine the capabilities the system is intended to provide. Requirements span functional (intended behavior) and non-functional (performance or legal).
 - Success criteria are risk adjusted and define what adequate performance looks like and should include accuracy thresholds, error tolerances, operational performance (latency, etc.), robustness and safety (thresholds for harmful output).
-- Architectural Design 
+- Architectural Design defines how the system is structured, component relationships, integration points, data flows, logging, safeguard placement and should include how inputs are validation processed, outputs filtered and generated, where safeguards and embedded, how fallback and sail safe mechanisms will operate, logging and monitoring are implemented, how components can be updated, isolated or replaced and how the system integrates with the orgs. systems.
+- Model Strategy 
 
 ## Key Terminology
  - **Refusal**: A response in which the model declines to generate content because it fails safety, legal or policy constraints.
