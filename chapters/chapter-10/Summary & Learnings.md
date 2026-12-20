@@ -2,7 +2,7 @@
 
 - **Reading date:** 12/19/2026
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** In Progress
+- **Status:** Complete
 
 ## Summary
 A model can only learn from what it has been shown and its capabilities correlate with what it's been shown. To ensure good governance is applied at this phase in the development lifecycle, are organization needs apply the below framework of questions:
