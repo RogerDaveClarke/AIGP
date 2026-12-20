@@ -2,7 +2,7 @@
 
 - **Reading date:** 12/2/2026
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** Started
+- **Status:** In Progress
 
 ## Summary
 Many jurisdictions have passed AI specific legislation, such as the EU, South Korea and United States, some of which is guidance other hard law in the form of frameworks.
