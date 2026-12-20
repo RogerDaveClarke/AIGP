@@ -25,6 +25,19 @@ Preparation of data should focus on collection and processing, quality assessmen
 - 
 ## Principal Learnings & Reflections
 
+
+### How Model Cards and Datasheets Work Together
+
+In AI governance and risk management (such as NIST AI RMF, ISO/IEC 42001, and EU AI Act compliance), the two documents complement each other:
+
+| Dimension | AI Model Card | AI Datasheet (Datasheet for Datasets) |
+| --------- | ------------- | ------------------------------------- |
+| Primary Artifact | The trained machine learning model	 | The training, fine-tuning, or evaluation dataset  |
+| Core Analogy | 	Nutrition label for a finished product | 	Ingredient sourcing and manufacturing spec sheet |
+| Key Focus | 	Architecture, benchmark accuracy, subgroup fairness, failure modes, and safe deployment | 	Provenance, sampling bias, consent, privacy/PII, preprocessing, and licensing |
+| Primary Audience | 	Model deployers, product managers, auditors, and end users | Data engineers, model trainers, legal/privacy teams, and compliance reviewers |
+
+
 ## Practical Implications
 
 ## Relevant Exam Objectives
