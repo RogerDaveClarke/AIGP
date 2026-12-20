@@ -2,7 +2,7 @@
 
 - **Reading date:** 11/18/2026
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** In Progress
+- **Status:** Completed
 
 ## Summary
 There is no single AI governance model for regulating AI. Many countries have adoption a soft non-binding and voluntary approach, often sector or technology specific and have use a distributed model leveraging existing legislation and regulatory bodies. Countries like Brazil and the U.K are moving closer to hard horizontal binding legislation, but most take a more cooperative approach with industry. All models share common principles such as safety, transparency but the implementation of these principles differs greatly. To stay abreast of changes, you can do the following:
