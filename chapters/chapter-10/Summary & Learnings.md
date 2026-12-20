@@ -11,8 +11,11 @@ A model can only learn from what it has been shown and its capabilities correlat
 Prior to data collection, an organization needs to determine what data is needed, what the sources are and if it can be used as intended. When determining what data is needed, consider if data is relevant to the specific model and its intended purpose, representants real-world conditions the model will operate in, is diverse enough to cover the range of groups and edges case required, is sufficient in volume and up to date for the chosen domain. There are many potential sources but typically these come from internet data, curated open sets, licensed 3rd party, human generated for this specific model, proprietary and synthetic. The key question to answer regarding if the data can be used as intended: is its use legal? An organization has an obligation to ensure its not exposed to litigation, through copyright infringement, privacy violation or breach of contracts. Many datasets come with specific conditions and, before an organization utilizes them, the following needs to be considered: publicly available data is a not a free-for-all to use and often has specific licensing conditions, websites and platforms either restrict or prohibit the use of their content for AI training, organizational policies and contractual obligations limit the use of proprietary data and personal or sensitive data requires a lawful use basis based on a privacy assessment with accompanying obligations and restrictions.
 
 ### Data Preparation
+Ingestion of data into the pipeline should apply specific preparation practices such as deidentification, deduplication and parse the data into a machine-readable format and applying filtering to remove harmful, unsafe or low value data keeping in mind that all choices here reflects a judgement about what a model should or should not learn and the consequences for the models' behavior. Filtering typically includes removing violence, abuse, self-harm, illegal activity, child sexual abuse material, chemical, biological, radiological, nuclear, personal information and spam. All choices should be fully documented. 
 
-### Shape Model Behavior
+document all decisions that either change the content or character of the data
+
+## Shape Model Behavior
 
 ### Manage the Training Process
 
