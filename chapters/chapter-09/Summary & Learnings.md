@@ -2,7 +2,7 @@
 
 - **Reading date:** 12/17
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** In Progress
+- **Status:** Complete
 
 ## Summary
 The design phase of an AI system provides, which is pre-development, a critical opportunity to apply governance principles that will positively influence early decisions, constrain later activities, potentially save costs down the road and provide a number of advantages such as **Accountability at the outset**, **Align AI system objectives with org. risk tolerance** and **Traceability and defensibility**. There are four core activities:
