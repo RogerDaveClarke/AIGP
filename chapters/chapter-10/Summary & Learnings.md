@@ -20,7 +20,8 @@ All decisions that either change the content or character of the data need to be
 
 ## Key Terminology
 - **Synthetic Data** Artificially created data designed to resemble patterns or characteristics of real data. Often use to fill gaps and augment datasets.
-- **Data Provenance** 
+- **Data Provenance** tracks data collection points, sources, collection methods, creator or provider, original purpose, applicable license(s), contractual terms and privacy considerations.
+- **Data Linage** tracks data transformation changes, location changes, systems and people who handled it focusing on processing steps impacting quality, legal compliance or model performance.
 - **Data Card**
 - **Data Sheet**
 - 
