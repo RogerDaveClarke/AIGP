@@ -1,8 +1,8 @@
 ﻿# Chapter 8: AI Industry Standards and Guidance
 
-- **Reading date:**
+- **Reading date:** 12/11/26
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** Not started
+- **Status:** Complete
 
 ## Summary
 
