@@ -9,6 +9,7 @@ A model can only learn from what it has been shown and its capabilities correlat
 ### Data Strategy
 
 ### Data Preparation
+Prior to data collection, an organization needs to determine what data is needed, what the sources are and if it can be used as intended. When determine what data is needed, consider if data is relevant to the specific model and its intended purpose, representants real-world conditions the model will operate in, is diverse enough to cover the range of groups and edges case required, is sufficient in volume and up to date for the chosen domain. There are many potential sources but typically these come from internet data, curated open sets, licensed 3rd party, human generated for this specific model, proprietary and synthetic.  
 
 ### Shape Model Behavior
 
