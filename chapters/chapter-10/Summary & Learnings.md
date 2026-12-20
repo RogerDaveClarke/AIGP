@@ -1,8 +1,8 @@
 ﻿# Chapter 10: Best Practices for Training AI
 
-- **Reading date:**
+- **Reading date:** 12/19/2026
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** Not started
+- **Status:** In Progress
 
 ## Summary
 
