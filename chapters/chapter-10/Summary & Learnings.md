@@ -16,8 +16,6 @@ Preparation of data should focus on collection and processing, quality assessmen
 ### Shape Model Behavior
 Training requires aligning a model's decision-making and outputs with a set of values, priorities and constraints encoding the behavioral standards the model should learn. Traditionally there are two ways of achieving this, supervised learning fine-tuning training on curated high-quality examples of desired behavior and reinforcement learning using human feedback to rank and reward the desired behaviors. A new approach by Claude is to develop a model constitution which explains the reasons behind the standards providing for and explaining in detail, properties such as being safe by not undermining a human's ability to oversee and correct the wrong behavior during training, ethical by being honest, avoiding harm and applying good values and judgement, complying with Anthropic's guidelines and helpfu to users. 
 
-which is a list of principles drawn from the United Nations Universal Declaration of Human Rights that guides a response base on recognizing a right to universal quality, fair treatment and protection against discrimination, least personal, private or confidential information belonging to others and, leave negative, insulting, harassing or hateful. The constitution also 
-
 ## Key Terminology
 - **Synthetic Data** Artificially created data designed to resemble patterns or characteristics of real data. Often use to fill gaps and augment datasets.
 - **Data Provenance** tracks data collection points, sources, collection methods, creator or provider, original purpose, applicable license(s), contractual terms and privacy considerations.
