@@ -1,10 +1,11 @@
 ﻿# Chapter 11: Identifying and Managing AI Risks
 
-- **Reading date:**
+- **Reading date:** 12/20/26
 - **Source edition:** AI Governance: From Strategy to Execution (IAPP)
-- **Status:** Not started
+- **Status:** In Progress
 
 ## Summary
+
 
 ## Key Terminology
 
