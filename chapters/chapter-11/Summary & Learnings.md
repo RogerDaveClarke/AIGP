@@ -21,7 +21,7 @@
 The MIT, EU, and NIST AI risk taxonomies all aim to categorize and mitigate AI harms, they serve fundamentally different functions: MIT is an academic empirical catalog of what can go wrong, the EU AI Act is a binding legal framework based on regulatory severity, and NIST AI RMF is a voluntary engineering standard focused on operational trustworthiness.
 
 
-###Core Overlaps (Where They Align)
+### Core Overlaps (Where They Align)
 Despite different structures, all three frameworks converge on five foundational risk pillars:
 • Fairness & Bias: MIT (Discrimination & Toxicity), EU (High-Risk data governance & non-discrimination), and NIST (Fair – with harmful bias managed, including systemic, statistical, and human-cognitive biases).
 • Safety, Robustness & Cybersecurity: MIT (AI System Safety, Failures & Limitations and Privacy & Security), EU (High-Risk accuracy/robustness/cybersecurity & GPAI systemic risk red-teaming), and NIST (Valid & Reliable, Safe, and Secure & Resilient).
@@ -30,7 +30,7 @@ Despite different structures, all three frameworks converge on five foundational
 • Privacy & Data Protection: MIT (Privacy compromise & sensitive data leakage), EU (Biometric bans & GDPR-aligned data governance), and NIST (Privacy-Enhanced).
 
 
-###Key Differences (Where They Diverge)
+### Key Differences (Where They Diverge)
 • Unit of Analysis (Use Case vs. Hazard vs. Lifecycle):
 	• EU classifies the application context (e.g., an AI used in HR is High Risk; the exact same model used for spam filtering is Minimal Risk).
 	• MIT classifies the underlying hazard mechanism regardless of industry, separating how a risk happens (Causal: Human vs. AI, Intentional vs. Unintentional, Pre- vs. Post-deployment) from where it lands (Domain).
@@ -43,7 +43,7 @@ Despite different structures, all three frameworks converge on five foundational
 	• MIT dedicates an entire domain to Malicious Actors & Misuse (cyberweapons, scams, disinformation at scale) and explicitly tags every risk by Intentionality.
 	• NIST addresses malicious abuse primarily through a defensive security lens (Secure & Resilient against adversarial attacks or data poisoning).
 	• EU focuses on prohibiting harmful deployments by providers/deployers rather than modeling third-party threat actor intent (except in systemic risk evaluations for frontier models).
-This governance crosswalk maps the **7 domains of the MIT AI Risk Repository** to the core trustworthy characteristics and functions of **NIST AI RMF 1.0**, alongside the binding legal articles of the **EU AI Act** (including the 2026 Digital Omnibus amendments).
+ This governance crosswalk maps the **7 domains of the MIT AI Risk Repository** to the core trustworthy characteristics and functions of **NIST AI RMF 1.0**, alongside the binding legal articles of the **EU AI Act** (including the 2026 Digital Omnibus amendments).
 
 | MIT Domain & Subdomains | NIST AI RMF 1.0 (Characteristics & Core Functions) | EU AI Act (Articles & Legal Obligations) |
 | :--- | :--- | :--- |
@@ -57,8 +57,7 @@ This governance crosswalk maps the **7 domains of the MIT AI Risk Repository** t
 
 ---
 
-## Operationalizing This Crosswalk
-
+### Operationalizing This Crosswalk
 * **Use MIT for Discovery (MAP):** Pull from MIT's 24 subdomains during threat modeling and brainstorming to ensure your risk register captures edge-case failure modes (such as multi-agent collusion or sycophancy).
 * **Use NIST for Engineering Controls (MEASURE & MANAGE):** Translate identified hazards into concrete testing protocols, telemetry thresholds, and human-AI interface safeguards using NIST's subcategories.
 * **Use the EU AI Act for Compliance Gating (GOVERN):** Filter mapped use cases against Articles 5, 6, 50, and 51–55 to identify requirements for formal conformity assessments, statutory documentation, and compliance deadlines (such as the **August 2, 2026** Article 50 transparency rules and the **December 2, 2027** Annex III High-Risk deadline).
