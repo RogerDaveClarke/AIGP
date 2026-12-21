@@ -18,11 +18,14 @@ There are several risk taxonomies with each having distinct features, sharing co
  	- Fairness and bias, Transparency and explainability and privacy
   
 
+  
+
 ## Key Terminology
 **Concept Drift** the relationship between inputs and outputs changes over time.
 **Data Drift** the distribution of input data changes.
 **Model Overfitting** happens when a model becomes overly complex or trains too long, causing it to memorize noise rather than capture true underlying relationships. This leads to low training error but high test error, indicating poor generalization
 **Model Brittleness** A “brittle” model is one that performs well in controlled, training conditions but fails or degrades sharply when exposed to even minor variations in real‑world data. This can happen because the model has overfit to the training dataset and lacks the ability to generalize to new, evolving conditions
+**Social-technical** In AI governance and risk management, a sociotechnical approach evaluates how an AI model's technical design interacts with real-world users, workflows, cultural norms, and institutional incentives.
 
 ## Principal Learnings & Reflections
 
