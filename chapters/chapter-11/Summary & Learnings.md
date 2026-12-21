@@ -23,26 +23,28 @@ The MIT, EU, and NIST AI risk taxonomies all aim to categorize and mitigate AI h
 
 ### Core Overlaps (Where They Align)
 Despite different structures, all three frameworks converge on five foundational risk pillars:
-• Fairness & Bias: MIT (Discrimination & Toxicity), EU (High-Risk data governance & non-discrimination), and NIST (Fair – with harmful bias managed, including systemic, statistical, and human-cognitive biases).
-• Safety, Robustness & Cybersecurity: MIT (AI System Safety, Failures & Limitations and Privacy & Security), EU (High-Risk accuracy/robustness/cybersecurity & GPAI systemic risk red-teaming), and NIST (Valid & Reliable, Safe, and Secure & Resilient).
-• Transparency & Explainability: MIT (Misinformation & Human-Computer Interaction provenance), EU (Limited Risk Art. 50 disclosures & High-Risk Art. 13 transparency), and NIST (Accountable & Transparent and Explainable & Interpretable).
-• Human Agency & Oversight: MIT (Human-Computer Interaction: over-reliance and loss of agency), EU (High-Risk Art. 14 human oversight & Art. 5 manipulation bans), and NIST (Human-AI configurations and cognitive bias mitigation).
-• Privacy & Data Protection: MIT (Privacy compromise & sensitive data leakage), EU (Biometric bans & GDPR-aligned data governance), and NIST (Privacy-Enhanced).
+
+ - Fairness & Bias: MIT (Discrimination & Toxicity), EU (High-Risk data governance & non-discrimination), and NIST (Fair – with harmful bias managed, including systemic, statistical, and human-cognitive biases).
+ - Safety, Robustness & Cybersecurity: MIT (AI System Safety, Failures & Limitations and Privacy & Security), EU (High-Risk accuracy/robustness/cybersecurity & GPAI systemic risk red-teaming), and NIST (Valid & Reliable, Safe, and Secure & Resilient).
+ - Transparency & Explainability: MIT (Misinformation & Human-Computer Interaction provenance), EU (Limited Risk Art. 50 disclosures & High-Risk Art. 13 transparency), and NIST (Accountable & Transparent and Explainable & Interpretable).
+ - Human Agency & Oversight: MIT (Human-Computer Interaction: over-reliance and loss of agency), EU (High-Risk Art. 14 human oversight & Art. 5 manipulation bans), and NIST (Human-AI configurations and cognitive bias mitigation).
+ - Privacy & Data Protection: MIT (Privacy compromise & sensitive data leakage), EU (Biometric bans & GDPR-aligned data governance), and NIST (Privacy-Enhanced).
 
 
 ### Key Differences (Where They Diverge)
-• Unit of Analysis (Use Case vs. Hazard vs. Lifecycle):
-	• EU classifies the application context (e.g., an AI used in HR is High Risk; the exact same model used for spam filtering is Minimal Risk).
-	• MIT classifies the underlying hazard mechanism regardless of industry, separating how a risk happens (Causal: Human vs. AI, Intentional vs. Unintentional, Pre- vs. Post-deployment) from where it lands (Domain).
-	• NIST evaluates system properties across the development lifecycle—treating trustworthiness as a balancing act of trade-offs (e.g., increasing privacy may reduce predictive accuracy).
-• Macro-Societal & Existential Risks:
-	• MIT explicitly tracks broad systemic harms that fall outside standard enterprise or product compliance, including Socioeconomic & Environmental Harms (job displacement, cultural devaluation, data center carbon footprint), Competitive Dynamics ("AI race" corner-cutting), and Loss of Control / Dangerous Capabilities.
-	• EU addresses frontier existential threats narrowly through its GPAI with Systemic Risk tier (models >10²⁵ FLOPs), while largely omitting labor displacement or environmental compute limits from its core prohibitions.
-	• NIST keeps its core taxonomy tightly scoped to organizational and socio-technical system risk, leaving macroeconomic labor or competitive race dynamics outside its 7 core characteristics.
-• Causal Attribution (Intent & Malicious Actors):
-	• MIT dedicates an entire domain to Malicious Actors & Misuse (cyberweapons, scams, disinformation at scale) and explicitly tags every risk by Intentionality.
-	• NIST addresses malicious abuse primarily through a defensive security lens (Secure & Resilient against adversarial attacks or data poisoning).
-	• EU focuses on prohibiting harmful deployments by providers/deployers rather than modeling third-party threat actor intent (except in systemic risk evaluations for frontier models).
+ - Unit of Analysis (Use Case vs. Hazard vs. Lifecycle):
+    - EU classifies the application context (e.g., an AI used in HR is High Risk; the exact same model used for spam filtering is Minimal Risk).
+	- MIT classifies the underlying hazard mechanism regardless of industry, separating how a risk happens (Causal: Human vs. AI, Intentional vs. Unintentional, Pre- vs. Post-deployment) from where it lands (Domain).
+	- NIST evaluates system properties across the development lifecycle—treating trustworthiness as a balancing act of trade-offs (e.g., increasing privacy may reduce predictive accuracy).
+ - Macro-Societal & Existential Risks:
+   - MIT explicitly tracks broad systemic harms that fall outside standard enterprise or product compliance, including Socioeconomic & Environmental Harms (job displacement, cultural devaluation, data center carbon footprint), Competitive Dynamics ("AI race" corner-cutting), and  - Loss of Control / Dangerous Capabilities.
+   - EU addresses frontier existential threats narrowly through its GPAI with Systemic Risk tier (models >10²⁵ FLOPs), while largely omitting labor displacement or environmental compute limits from its core prohibitions.
+   - NIST keeps its core taxonomy tightly scoped to organizational and socio-technical system risk, leaving macroeconomic labor or competitive race dynamics outside its 7 core characteristics.
+ - Causal Attribution (Intent & Malicious Actors):
+   - MIT dedicates an entire domain to Malicious Actors & Misuse (cyberweapons, scams, disinformation at scale) and explicitly tags every risk by Intentionality.
+   - NIST addresses malicious abuse primarily through a defensive security lens (Secure & Resilient against adversarial attacks or data poisoning).
+   - EU focuses on prohibiting harmful deployments by providers/deployers rather than modeling third-party threat actor intent (except in systemic risk evaluations for frontier models).
+ 
  This governance crosswalk maps the **7 domains of the MIT AI Risk Repository** to the core trustworthy characteristics and functions of **NIST AI RMF 1.0**, alongside the binding legal articles of the **EU AI Act** (including the 2026 Digital Omnibus amendments).
 
 | MIT Domain & Subdomains | NIST AI RMF 1.0 (Characteristics & Core Functions) | EU AI Act (Articles & Legal Obligations) |
