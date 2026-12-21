@@ -5,7 +5,14 @@
 - **Status:** In Progress
 
 ## Summary
-There are several risk taxonomies with each having distinct features, sharing commonalities, and serving different purposes. Specific to this chapter is the academic based MSI Risk Taxonomy which categorizes risks across the following domains: Discrimination and toxicity, Privacy and security, Misinformation, Malicious actors, Human-computer interaction, Socioeconomic and environmental harms, System safety and failures and limitations. On broader note, we also need to consider Power Centralization and unfair distribution of benefits, Increased inequality and decline in employment quality, Economic and cultural devaluation of human effort, Competitive dynamics and Governance failures.  
+There are several risk taxonomies with each having distinct features, sharing commonalities, and serving different purposes. Specific to this chapter is the academic based MSI Risk Taxonomy which categorizes risks across the following domains: Discrimination and toxicity, Privacy and security, Misinformation, Malicious actors, Human-computer interaction, Socioeconomic and environmental harms, System safety and failures and limitations. On broader note, we also need to consider Power Centralization and unfair distribution of benefits, Increased inequality and decline in employment quality, Economic and cultural devaluation of human effort, Competitive dynamics and Governance failures. Unlike the EU AI Act, where an organization's obligations are dictated strictly by the statutory risk tier of its use case, the MIT framework allows organizations to be flexible focusing on:
+- Technical Risks
+  - Model behavior failures
+  - Data quality failures
+  - Infrastructure failures (misconfiguration, insecure APIs, weak identity or IAM controls
+  - Evaluation failures (testing metrics or conditions don't reflect real-world operational enviroment)
+- Systems and organizational
+   -  
 
 ## Key Terminology
 **Concept Drift** the relationship between inputs and outputs changes over time.
